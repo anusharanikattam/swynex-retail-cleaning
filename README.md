@@ -35,7 +35,7 @@
 - `retail_sales_clean.csv` — Cleaned dataset with `gross_revenue` and `net_revenue`.
 - `retail_sales_quarantined.csv` — Audit log of removed exact duplicates and quarantined invalid rows.
 - `validation_log.csv` — Completed validation test cases (`T01`–`T03`) with expected results, observed results, and evidence.
-- `README.md` — Tools, workflow, assumptions, limitations, and reconciliation report.
+- `README.md` — Tools, workflow, assumptions, limitations, and reconciliation report...
 
 ## Assumptions & Limitations
 - Distinct orders sharing the same `order_id` were not all present as non-exact duplicates in this sample; exact row deduplication (`keep='first'`) was used per the Learning Guide.
