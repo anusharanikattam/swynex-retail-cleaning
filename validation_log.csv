@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid records parse cleanly and net revenue calculates for non-returned orders,"Parsed 483 valid records; net revenue=$699,180.00 across 444 non-returned rows",PASS,"retail_sales_clean.csv (483 rows, 0 nulls)"
+T02,Missing or empty input,Rows with missing/blank unit_price are quarantined without crashing,Quarantined 8 deduplicated rows with missing/invalid unit_price,PASS,"retail_sales_quarantined.csv (e.g., ORD-0149, ORD-0086)"
+T03,Constraint violation,Exact duplicates (keep first) removed and invalid dates quarantined with full reconciliation,Removed 25 exact duplicates and quarantined 17 data-issue rows (total=525),PASS,retail_sales_quarantined.csv and README.md reconciliation table
